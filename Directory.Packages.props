@@ -10,7 +10,7 @@
     <PackageVersion Include="Aspire.Npgsql" Version="9.4.0"/>
     <PackageVersion Include="Aspire.Npgsql.EntityFrameworkCore.PostgreSQL" Version="9.4.0"/>
     <PackageVersion Include="CommunityToolkit.HighPerformance" Version="8.4.0"/>
-    <PackageVersion Include="coverlet.collector" Version="6.0.4"/>
+    <PackageVersion Include="coverlet.collector" Version="10.1.1"/>
     <PackageVersion Include="Dapper" Version="2.1.66"/>
     <PackageVersion Include="Escendit.Tools.Branding" Version="1.2.0"/>
     <PackageVersion Include="Escendit.Tools.CodeAnalysis.NetAnalyzers" Version="0.6.0"/>
