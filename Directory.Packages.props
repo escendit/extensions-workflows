@@ -50,7 +50,7 @@
     <PackageVersion Include="Microsoft.Kiota.Abstractions" Version="1.17.2"/>
     <PackageVersion Include="Microsoft.Kiota.Bundle" Version="1.17.2"/>
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.13.0"/>
-    <PackageVersion Include="Microsoft.Orleans.Client" Version="9.2.1"/>
+    <PackageVersion Include="Microsoft.Orleans.Client" Version="10.4.2"/>
     <PackageVersion Include="Microsoft.Orleans.Clustering.AdoNet" Version="9.2.1"/>
     <PackageVersion Include="Microsoft.Orleans.Core" Version="9.2.1"/>
     <PackageVersion Include="Microsoft.Orleans.Core.Abstractions" Version="9.2.1"/>
