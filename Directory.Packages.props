@@ -86,7 +86,7 @@
     <PackageVersion Include="Swashbuckle.AspNetCore.SwaggerGen" Version="8.1.1"/>
     <PackageVersion Include="System.ServiceModel.Federation" Version="8.1.2"/>
     <PackageVersion Include="System.ServiceModel.Http" Version="8.1.2"/>
-    <PackageVersion Include="System.ServiceModel.NetFramingBase" Version="8.1.2"/>
+    <PackageVersion Include="System.ServiceModel.NetFramingBase" Version="10.1.0"/>
     <PackageVersion Include="System.ServiceModel.NetTcp" Version="8.1.2"/>
     <PackageVersion Include="System.ServiceModel.Primitives" Version="8.1.2"/>
     <PackageVersion Include="System.ServiceModel.UnixDomainSocket" Version="8.1.2"/>
