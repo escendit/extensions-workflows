@@ -26,6 +26,9 @@ jobs:
     name: "Auto Label"
     if: github.event_name == 'pull_request'
     permissions:
+      # Job-level permissions replace the workflow-level map, so read access
+      # to load the Release Drafter config has to be granted again here.
+      contents: read
       pull-requests: write
     runs-on: ubuntu-latest
     steps:
