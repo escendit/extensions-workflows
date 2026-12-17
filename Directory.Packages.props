@@ -18,7 +18,7 @@
     <PackageVersion Include="Escendit.Tools.CodeAnalysis.xUnitAnalyzers" Version="0.1.0"/>
     <PackageVersion Include="FluentMigrator" Version="7.1.0"/>
     <PackageVersion Include="FluentMigrator.Extensions.Postgres" Version="7.1.0"/>
-    <PackageVersion Include="FluentMigrator.Runner" Version="7.1.0"/>
+    <PackageVersion Include="FluentMigrator.Runner" Version="8.0.1"/>
     <PackageVersion Include="FluentMigrator.Runner.Core" Version="7.1.0"/>
     <PackageVersion Include="FluentMigrator.Runner.Postgres" Version="7.1.0"/>
     <PackageVersion Include="FluentValidation.DependencyInjectionExtensions" Version="12.0.0"/>
