@@ -58,12 +58,12 @@
       },
       "Temporalio.Extensions.Hosting": {
         "type": "Direct",
-        "requested": "[1.9.0, )",
-        "resolved": "1.9.0",
-        "contentHash": "jN9Y1htuM1TnjwcFP3OgH8FTCHJgubWrWB9jMe/Muyaz11qnguxxWrJrMo6I15uQPYTQ2AJ3lLxJ5w+zSOwGlA==",
+        "requested": "[1.23.0, )",
+        "resolved": "1.23.0",
+        "contentHash": "kT/xY2rw+i4pkL4hnR+CKRnQnbTqsabUjyGXW2H5bI1YOVmUWVh/agpyM1DFCJEA+yiSesZPU+/dQ8IdLeBQxQ==",
         "dependencies": {
           "Microsoft.Extensions.Hosting": "8.0.1",
-          "Temporalio": "1.9.0"
+          "Temporalio": "1.23.0"
         }
       },
       "Temporalio.Extensions.OpenTelemetry": {
@@ -273,8 +273,8 @@
       },
       "NexusRpc": {
         "type": "Transitive",
-        "resolved": "0.2.0",
-        "contentHash": "IomEdX2Lh+UMnh++XC+NXugfusOAPOOo2i8xogUILqgyfN2r+36HtPONawMt1VJeS8ucBce85AnTK6eeUeU0Vg=="
+        "resolved": "0.5.0",
+        "contentHash": "Kcb6c8xHvWy+Q3shNro1I1ZFBWKmnJxxumRpo5qoiLpm3mi+a1dh9rxF4ZnJ/3RTSBGD0x5TXNbTaucOuPFWnA=="
       },
       "OpenTelemetry.Api": {
         "type": "Transitive",
@@ -382,12 +382,12 @@
       "Temporalio": {
         "type": "CentralTransitive",
         "requested": "[1.9.0, )",
-        "resolved": "1.9.0",
-        "contentHash": "BysoHnmFOPSNwkvqlDjdUdXhqt8s/qEBYFGY1kF0Jr74pkuHvfpHBqyBhWrZ02X2qTPYAwkfRqicug765L8sCw==",
+        "resolved": "1.23.0",
+        "contentHash": "/a3USDgnll1mv78jtejS5uMd/F5MGNdcSgnyuCHUH/Ts0/DggfYNQE0bBlVpZZbJaej8UynYgsJFAsgWJVt/xQ==",
         "dependencies": {
           "Google.Protobuf": "3.26.1",
           "Microsoft.Extensions.Logging.Abstractions": "2.2.0",
-          "NexusRpc": "0.2.0"
+          "NexusRpc": "0.5.0"
         }
       }
     }
