@@ -53,7 +53,7 @@
     <PackageVersion Include="Microsoft.Orleans.Client" Version="9.2.1"/>
     <PackageVersion Include="Microsoft.Orleans.Clustering.AdoNet" Version="9.2.1"/>
     <PackageVersion Include="Microsoft.Orleans.Core" Version="9.2.1"/>
-    <PackageVersion Include="Microsoft.Orleans.Core.Abstractions" Version="9.2.1"/>
+    <PackageVersion Include="Microsoft.Orleans.Core.Abstractions" Version="10.4.2"/>
     <PackageVersion Include="Microsoft.Orleans.EventSourcing" Version="9.2.1"/>
     <PackageVersion Include="Microsoft.Orleans.Hosting.Kubernetes" Version="9.2.1"/>
     <PackageVersion Include="Microsoft.Orleans.Persistence.AdoNet" Version="9.2.1"/>
