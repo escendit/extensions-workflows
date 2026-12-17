@@ -68,12 +68,12 @@
       },
       "Temporalio.Extensions.OpenTelemetry": {
         "type": "Direct",
-        "requested": "[1.9.0, )",
-        "resolved": "1.9.0",
-        "contentHash": "7KfqCB0oxxLAF72AxEJDXCLWPZKF2ofwjiHBHgx9P1IXn+dQAWlbMXWvPm4ESIm+RwcJQCn35d7fgpCOhRY2ug==",
+        "requested": "[1.23.0, )",
+        "resolved": "1.23.0",
+        "contentHash": "TADv0Q4K1OqXGn4oiSiA9qE2gH8+giicVzlhVvlgwCZnds8H7f9Fn048iIO4NeDlIaNTN4Jqw7wPMvVCn+AFYQ==",
         "dependencies": {
-          "OpenTelemetry.Api": "1.4.0",
-          "Temporalio": "1.9.0"
+          "OpenTelemetry.Api": "1.15.3",
+          "Temporalio": "1.23.0"
         }
       },
       "Google.Protobuf": {
@@ -273,13 +273,13 @@
       },
       "NexusRpc": {
         "type": "Transitive",
-        "resolved": "0.2.0",
-        "contentHash": "IomEdX2Lh+UMnh++XC+NXugfusOAPOOo2i8xogUILqgyfN2r+36HtPONawMt1VJeS8ucBce85AnTK6eeUeU0Vg=="
+        "resolved": "0.5.0",
+        "contentHash": "Kcb6c8xHvWy+Q3shNro1I1ZFBWKmnJxxumRpo5qoiLpm3mi+a1dh9rxF4ZnJ/3RTSBGD0x5TXNbTaucOuPFWnA=="
       },
       "OpenTelemetry.Api": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "754QKfiEZ3TNR3lOWS+u15qJYOVMWXhuUy8zjCXtgbaJihCFga3Wm3UZ9ggC5CJiUEjyeR6vw66NBZUxMOPTNQ=="
+        "resolved": "1.15.3",
+        "contentHash": "fX+fkCysfPut+qCcT3bKqyX4QN9Saf4CgX8HLOHywEVD+Xr7sULtfuypITpoDysjx8R59dn/3mWhgimMH8cm/g=="
       },
       "System.Diagnostics.EventLog": {
         "type": "Transitive",
@@ -382,12 +382,12 @@
       "Temporalio": {
         "type": "CentralTransitive",
         "requested": "[1.9.0, )",
-        "resolved": "1.9.0",
-        "contentHash": "BysoHnmFOPSNwkvqlDjdUdXhqt8s/qEBYFGY1kF0Jr74pkuHvfpHBqyBhWrZ02X2qTPYAwkfRqicug765L8sCw==",
+        "resolved": "1.23.0",
+        "contentHash": "/a3USDgnll1mv78jtejS5uMd/F5MGNdcSgnyuCHUH/Ts0/DggfYNQE0bBlVpZZbJaej8UynYgsJFAsgWJVt/xQ==",
         "dependencies": {
           "Google.Protobuf": "3.26.1",
           "Microsoft.Extensions.Logging.Abstractions": "2.2.0",
-          "NexusRpc": "0.2.0"
+          "NexusRpc": "0.5.0"
         }
       }
     }
